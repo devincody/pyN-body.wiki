@@ -1,4 +1,4 @@
-Welcome to the pyN-body wiki! My name is Devin and I'll be your guide.
+Welcome to the pyN-body wiki!
 
 Numerical Nbody simulations use models of gravity to approximate the dynamics of objects. In this simulation, we  represent objects (whether they are planets, comets, stars, or galaxies) as single points. How these planets move relative  to each other within the frame of view is dependent on how much mass they have and where they are relative to the other  particles. In this simulation, we forsake units and use the non-relativistic (newtonian) inverse square law to calculate  acceleration:
 
@@ -12,9 +12,9 @@ Numerical Nbody simulations use models of gravity to approximate the dynamics of
 
 In other words, the acceleration felt by a particle due to the mass of another particle (nam) is equal (proportional) to nam.mass/(radius^2). Note that a psudo-softening radius of .7 is used to prevent objects from being flung far from the simulation. The X,Y,Z components of the acceleration are found using the following lines:
 
-    self.Xacceleration +=  self.totalaccel*Xdiff/(radius) # Calculate acceleration in x-direction
-    self.Yacceleration +=  self.totalaccel*Ydiff/(radius) # Calculate acceleration in y-direction
-    self.Zacceleration +=  self.totalaccel*Zdiff/(radius) # Calculate acceleration in z-direction
+    self.Xacceleration +=  self.totalaccel*Xdiff/(radius) # Calculate acceleration in x
+    self.Yacceleration +=  self.totalaccel*Ydiff/(radius) # Calculate acceleration in y
+    self.Zacceleration +=  self.totalaccel*Zdiff/(radius) # Calculate acceleration in z
 
 The positions of the objects are determined by numerical integration (marginally better than numerical differentiation):
 
