@@ -18,6 +18,6 @@ In other words, the acceleration felt by a particle due to the mass of another p
 
 The positions of the objects are determined by numerical integration (marginally better than numerical differentiation):
 
-        self.Xposition = self.Xposition + Xvelo*dtime + (dtime**2)*(Xac)/2 #Xf = Xi + Vt + .5at^2
-        self.Yposition = self.Yposition + Yvelo*dtime + (dtime**2)*(Yac)/2
-        self.Zposition = self.Zposition + Zvelo*dtime + (dtime**2)*(Zac)/2
+    self.Xposition = self.Xposition + Xvelo*dtime + (dtime**2)*(Xac)/2 #Xf = Xi + Vt + .5at^2
+    self.Yposition = self.Yposition + Yvelo*dtime + (dtime**2)*(Yac)/2
+    self.Zposition = self.Zposition + Zvelo*dtime + (dtime**2)*(Zac)/2
